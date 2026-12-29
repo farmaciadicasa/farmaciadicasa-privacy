@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Organizza la farmacia di casa con scanner, promemoria e profili Famiglia. Scarica gratis per iPhone e iPad.">
+<title>Farmacia di Casa — La tua farmacia di famiglia</title>
+<link rel="icon" href="logo.png">
+<style>
+:root { color-scheme: light; font-family: system-ui, sans-serif; color: #093d33; background: #e8f7ef; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main, footer { width: min(1120px, calc(100% - 36px)); margin: auto; }
+header { display: flex; align-items: center; gap: .75rem; padding-block: 28px; font-weight: 750; }
+header img { width: 52px; height: 52px; border-radius: 12px; }
+.hero { display: grid; align-items: center; gap: clamp(24px, 5vw, 66px); grid-template-columns: 1fr 1fr; padding-block: clamp(12px, 5vw, 56px); }
+h1 { font-size: clamp(2.45rem, 5.2vw, 4.5rem); letter-spacing: -.055em; line-height: 1.03; margin: 0; }
+p, li { font-size: 1.075rem; line-height: 1.55; }
+.cta { display: inline-flex; min-height: 48px; align-items: center; padding: 10px 24px; border-radius: 12px; background: #124e40; color: white; text-decoration: none; font-weight: 700; }
+a:focus-visible { outline: 3px solid #0064b1; outline-offset: 4px; }
+.screen { display: block; width: 100%; aspect-ratio: 1.21; object-fit: cover; object-position: center top; border: 5px solid #163a33; border-radius: 18px; box-shadow: 0 16px 35px #0e4b3729; }
+.plans { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; padding-block: 22px; }
+article { border-radius: 18px; padding: 20px 24px; background: #fff; }
+h2 { margin: 0; font-size: 1.45rem; }
+ul { padding-inline-start: 1.2em; }
+footer { display: flex; gap: 18px; flex-wrap: wrap; padding-block: 20px 36px; }
+footer a { color: #124e40; }
+@media (max-width: 720px) { .hero, .plans { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+<header><img src="logo.png" width="52" height="52" alt=""> Farmacia di Casa</header>
+<section class="hero" aria-labelledby="titolo">
+<div>
+<h1 id="titolo">La farmacia di famiglia, in ordine.</h1>
+<p>Scansiona i prodotti, rileva le scadenze con la fotocamera e ritrova medicinali, promemoria e profili Famiglia in un’unica app.</p>
+<a class="cta" href="https://apps.apple.com/app/apple-store/id6836969633?pt=129833414&amp;ct=meta_instagram_it_fdc20&amp;mt=8">Scarica gratis su App Store</a>
+<p>Per iPhone e iPad.</p>
+</div>
+<img class="screen" src="farmacia.png" alt="Inventario di Farmacia di Casa su iPad con prodotti dimostrativi">
+</section>
+<section class="plans" aria-label="Piano gratuito e Premium">
+<article>
+<h2>Piano gratuito</h2>
+<ul><li>Fino a 25 schede prodotto attive</li><li>Scanner, profili Famiglia e avvisi standard</li><li>Storico e backup locale cifrato</li></ul>
+<p>Le confezioni di uno stesso prodotto occupano una sola scheda. I prodotti già salvati restano disponibili anche oltre il limite.</p>
+</article>
+<article>
+<h2>Premium a 4,99 € all’anno</h2>
+<ul><li>Schede prodotto illimitate</li><li>Scorte minime e lista della spesa</li><li>Kit viaggio e preavvisi personalizzati</li></ul>
+<p>Abbonamento facoltativo a rinnovo automatico, gestibile dall’App Store.</p>
+</article>
+</section>
+<img class="screen" src="famiglia.png" alt="Schermata dei profili Famiglia con nomi dimostrativi" loading="lazy">
+</main>
+<footer><a href="../">Informativa privacy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Termini di utilizzo</a></footer>
+</body>
+</html>
